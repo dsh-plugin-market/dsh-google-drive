@@ -1,0 +1,25 @@
+# Google Drive plugin.
+#
+# `singleton: true` lets the plugin find its own Loader row and save settings
+# through `ctx.configEditor`, which persists an override of this row in the
+# profile's cordis.patch.yml instead of editing this file. Sign-in tokens are
+# never stored here: they live in the credential store as a
+# `google-drive/google` record. The Google MCP server itself is registered at
+# runtime on `ctx.mcpManager` (server key `gdrive`), not inserted as a row.
+#
+# Defaults are deliberate: `readOnly: true` keeps the agent from changing a
+# document until the user turns it off; `folderId` and `downloadDir` stay
+# unset so search covers the whole Drive and exports land in the session
+# working directory.
+- insert:
+    - id: google-drive
+      name: '@local/dsh-google-drive'
+      singleton: true
+      config:
+        readOnly: true
+        folderId: null
+        downloadDir: null
+        clientId: null
+        extensionPublisher: null
+        extensionVersion: null
+        extensionPath: null

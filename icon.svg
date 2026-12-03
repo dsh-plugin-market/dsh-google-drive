@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Google Drive">
+  <!-- A cloud (the shared Drive) with a document and a sync arrow: read, edit, download. -->
+  <defs>
+    <linearGradient id="gd-cloud" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#6fbdf2"/>
+      <stop offset="1" stop-color="#2f7fbf"/>
+    </linearGradient>
+  </defs>
+  <path d="M10.9 23.4c-2.7 0-4.9-2-4.9-4.6 0-2.4 1.9-4.4 4.3-4.6 0.6-3 3.3-5.3 6.5-5.3 3 0 5.6 2 6.3 4.7 2.4 0.3 4.3 2.3 4.3 4.8 0 2.8-2.3 5-5.1 5z" fill="url(#gd-cloud)"/>
+  <!-- document -->
+  <rect x="14.1" y="11.6" width="8.2" height="10.6" rx="1.1" fill="#ffffff"/>
+  <path d="M16.1 14.6h4.2M16.1 17h4.2M16.1 19.4h2.6" stroke="#3b7fb8" stroke-width="1.05" stroke-linecap="round"/>
+  <!-- download / sync arrow at the lower right of the cloud -->
+  <path d="M27.4 20.6v5.2M25.2 23.6l2.2 2.2 2.2-2.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

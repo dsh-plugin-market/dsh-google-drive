@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Google Drive settings page: a signed-in account card above plugin settings">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2230"/>
+      <stop offset="1" stop-color="#11161f"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#6fbdf2"/>
+      <stop offset="1" stop-color="#2f7fbf"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="300" rx="16" fill="url(#bg)"/>
+  <!-- settings panel -->
+  <rect x="40" y="32" width="360" height="236" rx="14" fill="#222b3a" stroke="#334052"/>
+  <rect x="64" y="60" width="132" height="12" rx="6" fill="#8b9bb0"/>
+  <rect x="64" y="80" width="214" height="8" rx="4" fill="#4a586c"/>
+  <!-- account card -->
+  <rect x="64" y="104" width="312" height="66" rx="10" fill="#283345" stroke="#38465b"/>
+  <circle cx="92" cy="137" r="15" fill="url(#cloud)"/>
+  <path d="M84 141c-2 0-3.6-1.5-3.6-3.4 0-1.7 1.4-3.2 3.2-3.4 0.4-2.2 2.4-3.9 4.8-3.9 2.2 0 4.1 1.5 4.6 3.5 1.8 0.2 3.2 1.7 3.2 3.5 0 2-1.7 3.7-3.8 3.7z" fill="#ffffff"/>
+  <rect x="120" y="122" width="150" height="10" rx="5" fill="#c9d4e2"/>
+  <rect x="120" y="140" width="96" height="8" rx="4" fill="#5d6c82"/>
+  <rect x="286" y="126" width="74" height="24" rx="12" fill="none" stroke="#4f6078"/>
+  <circle cx="332" cy="138" r="5" fill="#2fa86b"/>
+  <!-- settings rows -->
+  <rect x="64" y="192" width="120" height="9" rx="4.5" fill="#8b9bb0"/>
+  <rect x="64" y="210" width="180" height="26" rx="8" fill="#1a2230" stroke="#38465b"/>
+  <rect x="64" y="248" width="150" height="9" rx="4.5" fill="#8b9bb0"/>
+  <rect x="300" y="244" width="76" height="20" rx="10" fill="#2f7fbf"/>
+  <circle cx="366" cy="254" r="7" fill="#ffffff"/>
+  <!-- document content flowing to the agent, on the right -->
+  <rect x="440" y="52" width="160" height="196" rx="12" fill="#f5f8fc"/>
+  <rect x="440" y="52" width="160" height="26" rx="12" fill="#dfe8f2"/>
+  <rect x="440" y="66" width="160" height="12" fill="#dfe8f2"/>
+  <rect x="460" y="94" width="88" height="9" rx="4.5" fill="#3d4c60"/>
+  <rect x="460" y="114" width="120" height="7" rx="3.5" fill="#a9b6c6"/>
+  <rect x="460" y="130" width="120" height="7" rx="3.5" fill="#a9b6c6"/>
+  <rect x="460" y="146" width="96" height="7" rx="3.5" fill="#a9b6c6"/>
+  <!-- a table block -->
+  <rect x="460" y="168" width="120" height="18" rx="3" fill="#cfe0ef"/>
+  <rect x="460" y="189" width="120" height="15" rx="3" fill="#e3edf6"/>
+  <rect x="460" y="207" width="120" height="15" rx="3" fill="#e3edf6"/>
+  <!-- sync arrow from the panel into the document -->
+  <path d="M412 150h36" stroke="#6fbdf2" stroke-width="4" stroke-linecap="round"/>
+  <path d="M440 141l10 9-10 9" fill="none" stroke="#6fbdf2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
